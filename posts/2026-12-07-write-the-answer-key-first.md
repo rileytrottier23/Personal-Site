@@ -48,6 +48,12 @@ The answer key won't always be right either. When you write keys by hand, some w
 
 It's the same reason one of my [rules for my AI assistant](https://rileytrottier.com/posts/guardrails-for-my-ai-assistant/) is no invented numbers. A wrong value that looks plausible is worse than an obvious gap, because nobody goes looking for it. A bad key does the same thing to an evaluation. It can mark a correct answer as a model error, or pass a wrong answer that happens to match it.
 
+## Testing the real thing
+
+A test set only helps if it runs through the feature you're actually shipping. In November, after reading a research post on AI-assisted work, I had my assistant build a harness of messy test cases for an AI feature. It looked realistic. Before it ran, I asked how the run would help if it wasn't using the actual agent. It wouldn't have. A great score would have told me nothing about the feature.
+
+I shelved it with a note to come back when I write the real evals, so nothing misleading came out of it. Building an eval is fast enough now that the bigger risk is building the wrong one and trusting the number. The question that caught it is one I'd ask of any eval: what exactly is this run exercising?
+
 ## Speed needs quality next to it
 
 I'd also pair every speed metric with a quality metric. Measuring how often work flows through without a person stepping in is useful. On its own, though, it rewards a system that's fast and wrong.
