@@ -46,10 +46,10 @@ I began my career at Workday by driving development for usage-based billing prod
 
 ## How I work
 
-- **AI proposes, rules decide:** where accuracy matters, I let AI draft and suggest, and keep a deterministic system responsible for the final result.
-- **Test with realistic data early:** if real data can't be used, I build realistic stand-ins with known right answers before the feature gets far.
-- **Write down open questions and decisions:** I keep a running list of what's unresolved and what was decided, so work can pause and restart without being redone.
-- **Measure the outcome, not a stand-in for it:** a green dashboard only matters if it tracks the thing users care about.
+- Where accuracy matters, AI drafts and suggests, and plain code makes the final call. More in [Probabilistic Planner, Deterministic Executor](https://rileytrottier.com/posts/probabilistic-planner-deterministic-executor/).
+- When real data can't be used, I test with realistic fake data that has known right answers, before the feature gets far.
+- I keep a running list of open questions and decisions, so work can pause and restart without being redone.
+- I pair every speed metric with a quality metric, because a system that's fast and wrong looks great on speed alone.
 
 ## Education
 

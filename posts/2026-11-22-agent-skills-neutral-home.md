@@ -31,11 +31,11 @@ Agent Skills wasn't the only handover that day. The foundation announced four ne
 
 Outside of work I keep a public skills library on GitHub. It's split into three repos by topic:
 
-- riley-pm-skills (16 skills)
-- riley-coding-skills (27)
-- riley-thinking-skills (22)
+- [riley-pm-skills](https://github.com/rileytrottier23/Riley-PM-Skills) (16 skills)
+- [riley-coding-skills](https://github.com/rileytrottier23/Riley-Coding-Skills) (27)
+- [riley-thinking-skills](https://github.com/rileytrottier23/riley-thinking-skills) (22)
 
-A fourth repo, Riley-Claude-Skills, is a hub that installs all three as one plugin marketplace. Each repo has a mine/ folder for skills I wrote and a vendored/ folder for skills other people wrote, pinned to the exact upstream commit I copied and kept under its original license. Most of the 65 are vendored. I wrote 17 of them.
+A fourth repo, [Riley-Claude-Skills](https://github.com/rileytrottier23/Riley-Claude-Skills), is a hub that installs all three as one plugin marketplace. Each repo has a mine/ folder for skills I wrote and a vendored/ folder for skills other people wrote, pinned to the exact upstream commit I copied and kept under its original license. Most of the 65 are vendored. I wrote 17 of them.
 
 One of mine, publish-skill-to-github, shows how plain the format is. When I say "push this skill", it works out which of the three repos a new skill belongs in, files it under mine/ or vendored/, and updates that repo's README, marketplace and changelog. The whole thing is a markdown file with instructions. There's no SDK or build step involved.
 

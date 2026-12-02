@@ -260,7 +260,7 @@ Square by default. Rounded corners appear only where the object is round in prin
 - **Nav:** Grotesk 14px soft ink links; the current page is ink, 600 weight, with a 2px ink underline. Theme and Motion controls sit at the right end as outlined pills.
 - **Lead story:** blue kicker, 38px headline (underline on hover), dek in soft ink, byline in small Grotesk.
 - **Index entry:** whole row is the link. Blue 11px category, 23px headline, 15px summary, small footer line. Rule underneath.
-- **Article:** drop cap, 18px body, blue links, figures with a 1px rule border and a Grotesk caption. Every post has at least one image, either a screenshot or a diagram Riley made.
+- **Article:** drop cap, 18px body, blue links, figures with a 1px rule border and a Grotesk caption. Each figure image links to its full-size file (zoom-in cursor, no link underline), because diagram text is too small to read on a phone at column width. Every post has at least one image, either a screenshot or a diagram Riley made.
 - **"Now" strip:** a small blue label with a pulsing dot showing what Riley is working on now. The dot is the only looping animation on the site, because it marks a live state. It stops under reduced motion.
 - **Colophon:** centred Grotesk 13px soft ink between a 3px ink rule and the page end.
 

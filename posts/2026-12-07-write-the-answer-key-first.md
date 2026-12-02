@@ -1,6 +1,6 @@
 ---
 title: Writing Answer Keys for AI Evaluations
-date: 2026-11-21
+date: 2026-12-07
 dek: Testing AI features with synthetic documents and known answers, separate scores for the model and the code, and a quality metric next to every speed metric.
 category: Product
 draft: true
@@ -31,7 +31,7 @@ Those are the cases that show where a model breaks. A clean, standard document d
 
 I only score documents that have a key. It's tempting to run everything you have through the model and look at the results. But a document without a key can't be scored, so you end up eyeballing it and deciding it looks right. I leave those out, even if it means a smaller test set.
 
-## Two scores, not one
+## Scoring the model and the code separately
 
 The features I work on pair a model with deterministic code, a setup I wrote about in [Probabilistic Planner, Deterministic Executor](https://rileytrottier.com/posts/probabilistic-planner-deterministic-executor/). The model reads and extracts, and the code calculates and checks. I score those two sides separately and never blend them into one number:
 
@@ -40,7 +40,7 @@ The features I work on pair a model with deterministic code, a setup I wrote abo
 
 If an end-to-end result is 90%, I need to know whether the model misread something or the code got the math wrong, because those are different problems with different fixes. A misread means changing how the model reads the document. A math error means fixing the rules in code, and that half can be tested like any other code, with the same input giving the same output every time.
 
-<figure><img src="../../evals-two-scores.webp" alt="One end-to-end result split into two scores: the model score for reading and extracting, and the code score for calculating and checking. Each failure type has a different fix" width="1000" height="820" loading="lazy"><figcaption>One number hides which half failed. Two numbers show it.</figcaption></figure>
+<figure><img src="../../evals-two-scores.webp" alt="One end-to-end result split into two scores: the model score for reading and extracting, and the code score for calculating and checking. Each failure type has a different fix" width="1000" height="820" loading="lazy"><figcaption>Separate scores show which half failed.</figcaption></figure>
 
 ## When the key is wrong
 
@@ -55,7 +55,5 @@ I'd also pair every speed metric with a quality metric. Measuring how often work
 Slow and wrong is easy to spot, because people are already looking at the work. Fast and wrong is the risky one. Everything looks smooth, the speed number goes up, and the mistakes go out without anyone checking them. The answer key is what lets you measure the quality half at all.
 
 <figure><img src="../../evals-speed-and-quality.webp" alt="A two-by-two grid of speed against quality. Fast and right is the goal. Slow and right is safe but costly. Slow and wrong is easy to spot. Fast and wrong is the risky corner that a speed metric alone would reward" width="1000" height="703" loading="lazy"><figcaption>Why a speed metric needs a quality metric next to it.</figcaption></figure>
-
-None of this needs a data science background. If you can write down the right answer, you can build an evaluation.
 
 *Views are my own and don't represent Workday.*
