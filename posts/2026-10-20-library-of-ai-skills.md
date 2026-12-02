@@ -31,6 +31,6 @@ Not every task needs a skill. A good one-off prompt is fine for something you'll
 
 When I fix my spec-writing skill, every spec after that gets better. Before, a good prompt disappeared into chat history the day I wrote it.
 
-If you've built up your own set of skills, I'd love to hear which ones you use most.
+In November the Agent Skills format these skills use moved to the Linux Foundation, and I wrote about [what that changes for this library](https://rileytrottier.com/posts/agent-skills-neutral-home/).
 
 *Views are my own and don't represent Workday.*

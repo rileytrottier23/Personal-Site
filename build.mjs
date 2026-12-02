@@ -56,6 +56,9 @@ const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').r
 const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const monthYear = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
+// Wrap each figure image in a link to the full-size file, so phone readers can tap to zoom.
+const linkFigures = (html) => html.replace(/<figure>(\s*)<img src="([^"]+)"([^>]*)>/g, '<figure>$1<a class="figure-link" href="$2"><img src="$2"$3></a>');
+
 const postsDir = path.join(root, 'posts');
 const posts = fs.readdirSync(postsDir)
   .filter((f) => f.endsWith('.md'))
@@ -64,7 +67,7 @@ const posts = fs.readdirSync(postsDir)
     const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
     const slug = data.slug || f.replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/\.md$/, '');
     const words = content.split(/\s+/).filter(Boolean).length;
-    return { ...data, date, slug, html: marked.parse(content), minutes: Math.max(1, Math.round(words / 230)) };
+    return { ...data, date, slug, html: linkFigures(marked.parse(content)), minutes: Math.max(1, Math.round(words / 230)) };
   })
   .filter((p) => !p.draft)
   .sort((a, b) => b.date.localeCompare(a.date));
