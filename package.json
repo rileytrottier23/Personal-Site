@@ -18,7 +18,7 @@
     "@resvg/resvg-js": "^2.6.2",
     "gray-matter": "^4.0.3",
     "marked": "^18.1.2",
-    "satori": "^0.63.2"
+    "satori": "^0.64.3"
   },
   "overrides": {
     "fflate": "^0.7.5"
