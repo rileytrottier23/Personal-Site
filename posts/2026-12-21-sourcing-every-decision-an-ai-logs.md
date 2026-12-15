@@ -1,9 +1,8 @@
 ---
 title: Sourcing Every Decision an AI Logs
-date: 2026-12-21
+date: 2026-12-14
 dek: AI meeting summaries can sound more certain than the room was. Now every logged change needs a source, and only material changes get logged.
 category: Product
-draft: true
 ---
 
 I use an AI assistant to summarize meetings and keep track of what's been decided on a project. I noticed the summaries often sound more certain than the room was. Someone thinks out loud for a minute, and the summary writes it down as "the team decided".
