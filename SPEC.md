@@ -24,6 +24,7 @@ Recruiters, product managers and other people who search for Riley and want to s
 - His title reads "Senior Product Manager" everywhere.
 - Nothing private, strategic or financial about his employer goes on the site.
 - Nothing is published without Riley checking it first.
+- Server errors may be sent to Sentry (when `SENTRY_DSN` is set), but reports never include visitor details, query strings or error messages (`lib/sentry.mjs`).
 
 ## Not building
 - Comments, logins or newsletters on the site.

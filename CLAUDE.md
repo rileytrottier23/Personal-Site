@@ -35,6 +35,7 @@ Read `DESIGN.md` before any visual change (colours, type, layout, motion). It ex
 | Install | `npm install` |
 | Build | `npm run build` |
 | Build + serve on :3000 | `npm run dev` |
+| Tests | `npm test` |
 
 ## Layout
 - `posts/` blog posts (`YYYY-MM-DD-slug.md`); `pages/` standalone pages
