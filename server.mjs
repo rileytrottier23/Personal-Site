@@ -2,6 +2,9 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { initSentry, captureServerError } from './lib/sentry.mjs';
+
+initSentry();
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), 'dist');
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.xml': 'application/xml', '.txt': 'text/plain' };
@@ -25,6 +28,7 @@ const server = http.createServer((req, res) => {
   } catch (err) {
     // Last line of defence: one bad request must never take the site down.
     console.error('Request failed:', err);
+    captureServerError(err);
     if (!res.headersSent) res.writeHead(500);
     res.end();
   }
