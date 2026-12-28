@@ -24,7 +24,7 @@ I began my career at Workday by driving development for usage-based billing prod
 
 <p class="role">Manager, Technology and Product Development (promoted from Product Manager) · 2020 – 2022</p>
 
-- Led the RFP response that won a $1.1B contract ahead of the company's IPO.
+- Led the technology section of the bid that won a $1.1B contract ahead of the company's IPO.
 - Ran hiring, feature development, budget and go-to-market for a new health-tech platform serving 15,000 veterans across Canada, growing company revenue by more than 200%.
 - Built an API strategy for a network of 5,000 healthcare providers to manage medical and financial data safely, with 100% partner retention.
 - Retired a legacy case management product and moved its resources to better opportunities, growing net revenue retention by 15%.
